@@ -1,0 +1,22 @@
+# Configuracion local (contiene credenciales)
+config.json
+projects.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Entornos virtuales
+.env
+venv/
+env/
+
+# Datos de usuario (no subir al repo)
+Data/
+Resultados/
+
+# Archivos temporales
+*.crdownload
+*.tmp
