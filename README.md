@@ -44,7 +44,7 @@ Generar → Filtrar → Enviar a RNA Composer → Limpiar PDB → Docking
 | 10 | Limpiar Enzima y Aptámeros | Normaliza cadenas, residuos y HETATM de los PDB |
 | 11 | ITD DOCK | Docking FFT+GPU con checkpoint |
 | 12 | HDOCK | Docking con HDOCK (solo Linux) |
-| 13 | HADDOCK3 | Docking dirigido por restricciones AIR |
+| 13 | HADDOCK3 | Docking semiflexible (solo Linux) |
 
 ---
 

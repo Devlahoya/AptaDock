@@ -647,7 +647,7 @@ class DashboardScreen(tk.Frame):
             {
                 "num": 13,
                 "title": "HADDOCK3",
-                "desc": "Docking dirigido por restricciones\n(AIR). Checkpoint incluido.",
+                "desc": "Docking semiflexible (solo Linux).\nCheckpoint incluido.",
                 "icon": "H3",
                 "action": self._open_haddock3,
             },
@@ -3357,7 +3357,7 @@ class Haddock3Dialog(tk.Toplevel):
 
     def _build_ui(self):
         label(self, "HADDOCK3 — Docking Dirigido", 14, bold=True).pack(pady=(20, 2))
-        label(self, "Docking por restricciones AIR. Solo Linux. No cierres esta ventana.",
+        label(self, "Docking semiflexible. Solo Linux. No cierres esta ventana.",
               9, color=C_SUBTEXT).pack()
 
         info = tk.Frame(self, bg=C_BG)
